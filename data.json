@@ -1,31 +1,7 @@
 {
- "actualizat": "2026-11-30T10:43:34+02:00",
+ "actualizat": "2026-12-01T10:43:33+02:00",
  "sursa": "Centrul de Dezvoltare SMART",
  "apeluri": [
-  {
-   "id": "apia-is-v-02",
-   "program": "APIA – Sector vitivinicol",
-   "domeniu": "Agricol",
-   "regiune": "Național",
-   "titlu": "IS-V-02 – Investiții în active corporale și necorporale în sectorul vitivinicol (9,35 mil. EUR, termen prelungit)",
-   "beneficiari": "Producători de vin: IMM-uri, întreprinderi sub 750 de angajați, PFA, ÎI, ÎF",
-   "suma": "Până la 1,5 mil. EUR/proiect; sesiunea se poate închide anticipat la 150% din plafon",
-   "descriere": "Intervenția IS-V-02 din Planul Strategic PAC 2023-2027 finanțează investiții în active corporale și necorporale din plantațiile viticole, instalațiile de procesare și infrastructura cramei, inclusiv construirea, extinderea sau modernizarea clădirilor pentru vinificație. Pot solicita sprijin IMM-urile și întreprinderile cu sub 750 de angajați sau cifră de afaceri anuală sub 200 de milioane de euro, producători viticoli cu plantații înscrise în Registrul plantațiilor viticole. Sprijinul maxim este de 1,5 milioane de euro pe proiect pentru achizițiile complexe și de 400.000 de euro pentru cele simple. Din alocarea de 9,35 milioane de euro, 30% este rezervat proiectelor complexe și 70% celor simple. Cererile se depun electronic prin sistemul APIA. Termenul a fost prelungit de la 19 octombrie la 30 noiembrie 2026, iar sesiunea se poate închide mai devreme dacă cererile depuse ating 150% din plafon. Intensitatea sprijinului și cheltuielile neeligibile sunt detaliate în ghidul APIA.",
-   "termen": "2026-11-30",
-   "url": "https://apia.org.ro/comunicat-de-presa/sesiunea-de-depunere-a-cererilor-de-finantare-pentru-investitiile-in-sectorul-vitivinicol-s-a-prelungit-pana-la-data-de-30-noiembrie-2026/"
-  },
-  {
-   "id": "apia-is-v-07",
-   "program": "APIA – Sector vitivinicol",
-   "domeniu": "Agricol",
-   "regiune": "Național",
-   "titlu": "IS-V-07 – Investiții pentru sporirea durabilității producției de vin (1,7 mil. EUR, termen prelungit)",
-   "beneficiari": "Producători de vin: IMM-uri, întreprinderi sub 750 de angajați, PFA, ÎI, ÎF",
-   "suma": "Conform ghidului APIA; sesiunea se poate închide anticipat la 150% din plafon",
-   "descriere": "Intervenția IS-V-07 din Planul Strategic PAC 2023-2027 finanțează investiții în active corporale și necorporale care sporesc durabilitatea producției de vin. Investițiile vizează gestionarea mai bună a apei, conversia la producția ecologică, tehnicile de producție integrată, echipamentele pentru agricultura de precizie sau digitalizată și conservarea solului cu captarea carbonului. Sunt eligibile, de exemplu, irigațiile la nivelul exploatației prin picurare cu consum redus, reutilizarea apei, senzorii și software-ul aferent. Pot aplica IMM-uri și întreprinderi cu sub 750 de angajați sau cifră de afaceri sub 200 de milioane de euro, producători viticoli cu plantații înscrise în Registrul plantațiilor viticole. Sprijinul maxim este de 650.000 de euro pentru achizițiile complexe și de 250.000 de euro pentru cele simple, cu 30%, respectiv 70% din alocarea de 1,7 milioane de euro. Cererile se depun electronic la APIA până la 30 noiembrie 2026, iar sesiunea se poate închide anticipat dacă cererile ating 150% din plafon. Intensitatea sprijinului și cheltuielile neeligibile sunt detaliate în ghidul APIA.",
-   "termen": "2026-11-30",
-   "url": "https://apia.org.ro/comunicat-de-presa/sesiunea-de-depunere-a-cererilor-de-finantare-pentru-investitiile-in-sectorul-vitivinicol-s-a-prelungit-pana-la-data-de-30-noiembrie-2026/"
-  },
   {
    "id": "leader-dr36-gal",
    "program": "LEADER (DR-36)",
