@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-06T10:42:21+02:00",
+ "actualizat": "2026-12-07T10:43:45+02:00",
  "sursa": "Centrul de Dezvoltare SMART",
  "apeluri": [
   {
@@ -13,6 +13,18 @@
    "descriere": "Prin intervenția DR-36 LEADER din PS PAC 2023-2027, fiecare Grup de Acțiune Locală (GAL) lansează apeluri de selecție conform propriei Strategii de Dezvoltare Locală, cu alocări și termene stabilite de GAL. Se pot finanța investiții (activități neagricole, economie circulară, infrastructură socială, de sănătate sau locală), proiecte de servicii precum instruiri și evenimente, proiecte mixte și start-up-uri neagricole. Pentru start-up, sprijinul este o sumă forfetară de maximum 70.000 euro pe plan de afaceri, plătită în două tranșe, iar GAL poate stabili un plafon mai mic. Celelalte proiecte primesc maximum 200.000 euro, cu intensitate de până la 65% pentru investițiile economice (80% pentru anumite investiții de mediu) și de până la 100% pentru proiectele de servicii sau de interes comunitar. Solicitantul trebuie să aibă sediul social sau punctul de lucru al proiectului pe teritoriul GAL. Proiectele sunt selectate de Comitetul de Selecție al GAL, apoi transmise la AFIR, care verifică eligibilitatea generală și încheie contractul de finanțare. Apelurile se găsesc pe site-ul fiecărui GAL și pe platforma gal.afir.ro.",
    "termen": null,
    "url": "https://gal.afir.ro/"
+  },
+  {
+   "id": "apia-hg1003-ingrasaminte",
+   "program": "APIA – Ajutor de stat",
+   "domeniu": "Agricol",
+   "regiune": "Național",
+   "titlu": "Compensarea creșterii prețurilor la îngrășăminte – HG nr. 1003/2026 (59,96 mil. EUR)",
+   "beneficiari": "Fermieri cu cerere unică de plată APIA 2026 și suprafețe eligibile la intervenția PD-01",
+   "suma": "Între 77,50 și 527,50 lei/ha, în funcție de cultură",
+   "descriere": "Ajutorul compensează creșterea prețurilor la îngrășămintele cumpărate între 28 februarie și 5 decembrie 2026, pentru grâu, porumb, floarea-soarelui, rapiță, sfeclă de zahăr, cartofi și legume în câmp, solarii sau sere. Cererea, însoțită de facturi sau bonuri fiscale, se depune la APIA în 15 zile lucrătoare; sprijinul nu poate depăși valoarea achizițiilor.",
+   "termen": "2026-12-31",
+   "url": "https://agrointel.ro/364827/subventia-apia-pentru-ingrasaminte-in-monitorul-oficial-conditii-acte-obligatorii-plata-pe-hectar"
   },
   {
    "id": "prsvo-turism-rural-statiuni",
