@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-08T10:43:09+02:00",
+ "actualizat": "2026-12-09T10:43:37+02:00",
  "sursa": "Centrul de Dezvoltare SMART",
  "apeluri": [
   {
@@ -13,6 +13,18 @@
    "descriere": "Prin intervenția DR-36 LEADER din PS PAC 2023-2027, fiecare Grup de Acțiune Locală (GAL) lansează apeluri de selecție conform propriei Strategii de Dezvoltare Locală, cu alocări și termene stabilite de GAL. Se pot finanța investiții (activități neagricole, economie circulară, infrastructură socială, de sănătate sau locală), proiecte de servicii precum instruiri și evenimente, proiecte mixte și start-up-uri neagricole. Pentru start-up, sprijinul este o sumă forfetară de maximum 70.000 euro pe plan de afaceri, plătită în două tranșe, iar GAL poate stabili un plafon mai mic. Celelalte proiecte primesc maximum 200.000 euro, cu intensitate de până la 65% pentru investițiile economice (80% pentru anumite investiții de mediu) și de până la 100% pentru proiectele de servicii sau de interes comunitar. Solicitantul trebuie să aibă sediul social sau punctul de lucru al proiectului pe teritoriul GAL. Proiectele sunt selectate de Comitetul de Selecție al GAL, apoi transmise la AFIR, care verifică eligibilitatea generală și încheie contractul de finanțare. Apelurile se găsesc pe site-ul fiecărui GAL și pe platforma gal.afir.ro.",
    "termen": null,
    "url": "https://gal.afir.ro/"
+  },
+  {
+   "id": "apia-zootehnie-ajutor-stat-2027",
+   "program": "APIA – Ajutor de stat",
+   "domeniu": "Agricol",
+   "regiune": "Național",
+   "titlu": "Ajutor de stat în sectorul creșterii animalelor pentru anul 2027 (OUG nr. 61/2023) – cereri inițiale",
+   "beneficiari": "Crescători de animale, cu cererea avizată în prealabil de Agenția Națională pentru Zootehnie (ANZ)",
+   "suma": "Între 30 și 140 lei/cap, în funcție de specie și activitate",
+   "descriere": "Ajutor de stat pentru anul 2027 acordat pentru întocmirea și menținerea registrelor genealogice ale raselor și pentru serviciile de determinare a calității genetice a animalelor (controlul performanțelor de producție la lapte, carne, lână și pielicele). Cererile inițiale se depun la centrul județean APIA în a cărui rază se află sediul solicitantului.",
+   "termen": "2026-12-15",
+   "url": "https://apia.org.ro/comunicat-de-presa/termen-limita-15-decembrie-pentru-cererile-initiale-de-ajutor-de-stat-in-sectorul-cresterii-animalelor/"
   },
   {
    "id": "apia-hg1003-ingrasaminte",
